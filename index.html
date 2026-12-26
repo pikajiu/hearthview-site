@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HearthView — Private TV &amp; Tablet Photo Frame</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <meta name="description" content="Turn any Android TV, Google TV, Fire TV, or tablet into a private, ad-free digital photo frame streaming from SMB/NAS, WebDAV, and Immich.">
+  <style>
+    :root { --bg:#0e1116; --card:#171b22; --border:#272e3a; --accent:#e07a3f; --text:#f3f4f6; --muted:#9ca3af; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:980px; margin:0 auto; padding:24px; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:16px 0; border-bottom:1px solid var(--border); }
+    .brand { font-size:22px; font-weight:700; letter-spacing:-0.02em; }
+    .brand span { color:var(--accent); }
+    nav a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:14px; }
+    nav a:hover { color:var(--text); }
+    .hero { padding:64px 0 40px; text-align:center; }
+    .hero h1 { font-size:44px; line-height:1.15; margin:0 0 18px; letter-spacing:-0.03em; }
+    .hero p { max-width:640px; margin:0 auto 28px; color:var(--muted); font-size:18px; }
+    .pill { display:inline-block; padding:6px 14px; border-radius:999px; background:rgba(224,122,63,0.14); color:#f4a261; font-size:13px; font-weight:600; margin-bottom:18px; }
+    .cta { display:inline-block; padding:14px 28px; border-radius:12px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; margin:6px; }
+    .cta.alt { background:var(--card); border:1px solid var(--border); color:var(--text); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin:40px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; }
+    .card h3 { margin:0 0 8px; font-size:18px; }
+    .card p { margin:0; color:var(--muted); font-size:14px; }
+    footer { border-top:1px solid var(--border); margin-top:56px; padding:24px 0; color:var(--muted); font-size:13px; text-align:center; }
+    footer a { color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Hearth<span>View</span></div>
+      <nav>
+        <a href="tv-screensaver-guide.html">Setup Guide</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="pill">100% Local &amp; Private · Zero Ads · No Subscription</div>
+      <h1>Turn your TV or spare tablet into a warm, living photo frame.</h1>
+      <p>Stream family photos and short videos directly from your own NAS (SMB 2/3), WebDAV server, or Immich library—no cloud uploads, no middleman servers, no recurring fees.</p>
+      <a class="cta" href="#pricing">Get on Google Play &amp; Fire TV</a>
+      <a class="cta alt" href="tv-screensaver-guide.html">TV Screensaver Guide</a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>SMB, WebDAV &amp; Immich</h3>
+        <p>Direct connection to Windows shares, Synology, QNAP, TrueNAS, Nextcloud, OpenList/AList, and self-hosted Immich servers with instant index caching.</p>
+      </div>
+      <div class="card">
+        <h3>Screensaver + Frame Mode</h3>
+        <p>Works as an Android DreamService screensaver on Sony, Shield, and Android TV—plus a standalone Frame Mode with scheduled sleep hours for tablets and locked TVs.</p>
+      </div>
+      <div class="card">
+        <h3>Smart Memory Curation</h3>
+        <p>Automatic burst deduplication, landscape HD filtering, camera-only EXIF detection, and "On This Day" priority resurfacing of memories from past years.</p>
+      </div>
+      <div class="card">
+        <h3>Photos + Short Videos</h3>
+        <p>Smooth crossfade slideshows blended seamlessly with short video clips. Muted by default with one-tap remote unmute.</p>
+      </div>
+      <div class="card">
+        <h3>Offline City Names &amp; Ambience</h3>
+        <p>Portrait blur-fill and dual-portrait collages eliminate harsh black bars. Optional minimalist clock, anti-burn-in drift, live Open-Meteo weather, and 100% offline GeoNames locations.</p>
+      </div>
+      <div class="card">
+        <h3>Phone QR Setup</h3>
+        <p>Tired of typing server passwords with a TV remote? Scan the QR code on screen to configure SMB, WebDAV, or Immich securely from your phone browser.</p>
+      </div>
+    </section>
+
+    <section id="pricing" class="card" style="text-align:center; padding:32px;">
+      <h2 style="margin:0 0 10px;">Simple, honest pricing</h2>
+      <p style="max-width:600px; margin:0 auto; color:var(--muted);">
+        <strong style="color:#fff;">Free:</strong> Up to 80 SMB photos, blur-fill display, clock overlay, zero ads.<br>
+        <strong style="color:#fff;">HearthView Pro (one-time unlock):</strong> Unlimited libraries, WebDAV, Immich, video mix, On This Day, burst dedupe, dual-portrait collage, live weather &amp; sleep schedule.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 HearthView · <a href="privacy.html">Privacy Policy</a> · <a href="tv-screensaver-guide.html">Setup Guide</a> · Contact: support@hearthview.app
+    </footer>
+  </div>
+</body>
+</html>

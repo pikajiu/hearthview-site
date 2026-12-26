@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy Policy — HearthView</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <style>
+    body { margin:0; padding:32px 20px; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:#0e1116; color:#e5e7eb; line-height:1.7; }
+    .wrap { max-width:760px; margin:0 auto; }
+    h1 { font-size:30px; margin:0 0 6px; }
+    h2 { font-size:19px; color:#f4a261; margin:28px 0 8px; }
+    p, li { color:#cbd5e1; font-size:15px; }
+    a { color:#f4a261; }
+    .muted { color:#9ca3af; font-size:13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Privacy Policy for HearthView</h1>
+    <p class="muted">Effective date: December 26, 2026 · App package: <code>com.hearthview.app</code></p>
+
+    <p>HearthView is designed to be <strong>local-first and privacy-first</strong>. We do not operate cloud media servers, we do not upload your photos or videos, and we do not include advertising or third-party analytics SDKs.</p>
+
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <ul>
+      <li><strong>Server credentials:</strong> SMB host/share/username/password, WebDAV URL/credentials, and Immich server URL/API key entered by you are stored exclusively on your device using app-private storage (with <code>android:allowBackup="false"</code>).</li>
+      <li><strong>Media cache &amp; preferences:</strong> Scaled photo thumbnails, preloaded short videos, hidden-item lists, and display preferences are stored locally in app cache/files so playback stays fast and works offline. You can clear all caches anytime inside Settings.</li>
+    </ul>
+
+    <h2>2. Photo Location Lookup (Offline)</h2>
+    <p>When "Show Offline City Name" is enabled, EXIF GPS coordinates are resolved locally on your device against a bundled GeoNames city database. Your photo coordinates are <strong>never</strong> uploaded to HearthView or any external mapping API.</p>
+
+    <h2>3. Optional Live Weather (Off by Default)</h2>
+    <p>Only if you explicitly enable the Live Weather overlay (Pro feature) and provide a city name, HearthView queries the public <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> API with the city name and its coordinates to display current temperature and weather conditions.</p>
+
+    <h2>4. Direct Connections to Your Servers</h2>
+    <p>All photo and video streams flow directly between your TV/tablet and the SMB, WebDAV, or Immich server you configured. When you use Phone QR Setup, a temporary HTTP server listens strictly on your local Wi-Fi network until closed.</p>
+
+    <h2>5. In-App Purchases</h2>
+    <p>Optional one-time Pro upgrades are processed securely by Google Play Billing or the Amazon Appstore. HearthView never sees or stores your payment card details.</p>
+
+    <h2>6. Data Deletion</h2>
+    <p>Because HearthView holds no user accounts or remote databases, you can delete all stored credentials, preferences, and cached media at any time by clearing app storage or uninstalling the app.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have privacy questions, contact <a href="mailto:support@hearthview.app">support@hearthview.app</a> (replace with your active support email before publishing).</p>
+    <p><a href="index.html">&larr; Back to HearthView</a></p>
+  </div>
+</body>
+</html>
